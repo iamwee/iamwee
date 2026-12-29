@@ -17,11 +17,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown   1 hr 14 mins          ██████████░░░░░░░░░░░░░░░   39.69 %
-Other      1 hr 4 mins           ████████▓░░░░░░░░░░░░░░░░   34.30 %
-Python     45 mins               ██████░░░░░░░░░░░░░░░░░░░   24.07 %
-Bash       2 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.25 %
-Swift      1 min                 ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.69 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
